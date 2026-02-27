@@ -1,0 +1,34 @@
+<p>template-binding works!</p>
+<h3>Olá {{ nome }} você tem {{ idade }} anos.</h3>
+<h4>Somatório: {{ sum(10, 5) }}</h4>
+<p>Soma direta: {{ 5 + 5 }}</p>
+
+<br/><br/>
+<h3>Property Binding</h3>
+<button [disabled]="isButtonDisabled">Clique aqui</button>
+
+<hr/>
+
+<h3>Attribute Binding</h3>
+<p [attr.aria-label]="nome">Testes de alteraçao de aria-label para o nome.</p>
+
+<hr/>
+
+<h3>Class and Style Binding</h3>
+
+<p [class.bigFont]="isBigFontClassActive">Teste de texto com classe CSS via class binding</p>
+<p [style.text-decoration]="'underline'">{{ idade }}</p>
+
+<hr/>
+
+<h3>Event Binding</h3>
+
+<button (click)="doTheButtonClickJob()">Click me!</button>
+<br/>
+<button (click)="nome = 'Maria'">Mudar nome para Maria</button>
+<br/>
+<button (click)="addAge()">Adicionar Idade</button>
+<br/>
+<input type="text" (keydown.shift.t)="keyShiftTTyped($event)" (keydown)="log($event)"/>
+<br/>
+<div (mousemove)="showMousePosition($event)" style="width: 100px; height: 100px; background-color: red;"></div>
